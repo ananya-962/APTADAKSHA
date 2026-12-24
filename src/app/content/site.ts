@@ -19,7 +19,7 @@ export const ticker = [
   "Execution tracking",
 ]
 
-export const nav = [
+export const nav: { label: string; href: string; children?: { label: string; href: string }[] }[] = [
   {
     label: "Services",
     href: "/services",

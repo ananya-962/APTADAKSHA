@@ -1,8 +1,8 @@
 # APTADAKSHA
 
-Marketing site for APTADAKSHA. It is a static React app. The contact form opens the visitor’s own email app. There is no server and no database.
+Marketing site for APTADAKSHA. It is a static Angular app. The contact form opens the visitor’s own email app. There is no server and no database.
 
-Replace the public details in [src/content/site.js](src/content/site.js) before launch:
+Replace the public details in [src/app/content/site.ts](src/app/content/site.ts) before launch:
 
 - `email` is currently `hello@example.com`
 - `phone` and `locations` are placeholders
@@ -15,34 +15,38 @@ npm install
 npm run dev
 ```
 
-Open the address Vite prints, usually `http://localhost:5173`.
+Open the address Angular prints, usually `http://127.0.0.1:5173`.
 
 ```bash
 npm run build
-npm run preview
 ```
+
+The production files are written to `dist`.
 
 ## Host on Cloudflare Pages
 
-1. Create a free Cloudflare account.
-2. In Cloudflare Pages, create a project and connect the GitHub repository `ananya-962/APTADAKSHA`.
-3. Build command: `npm run build`
-4. Build output directory: `dist`
-5. Production branch: `main`
+The live project is a direct upload, so a GitHub push does not republish the site. From this folder, after a build:
 
-Each push to `main` republishes the site.
+```bash
+npx wrangler pages deploy dist --project-name aptadaksha
+```
 
-## Point the Wix domain at Cloudflare
+If the project is later connected to GitHub, use:
+
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Production branch: `main`
+
+## Point the domain at Cloudflare
 
 The domain stays registered at Wix. The site is not built in the Wix editor.
 
-1. After the Pages project exists, add the custom domain in Cloudflare.
-2. Cloudflare shows two nameservers.
-3. In Wix, open the domain settings and replace the nameservers with those two.
-4. Wait for DNS to update. Cloudflare then issues the certificate.
+1. In Cloudflare, the zone for `aptadaksha.com` uses nameservers `elisabeth.ns.cloudflare.com` and `ezra.ns.cloudflare.com`.
+2. DNS has proxied CNAME records for `@` and `www`, both targeting `aptadaksha.pages.dev`.
+3. The Pages project lists `aptadaksha.com` and `www.aptadaksha.com` as custom domains.
 
 `public/_redirects` is copied into the build so refresh works on inner pages such as `/contact`.
 
 ## Contact form
 
-The address is the `email` value in `src/content/site.js`. Submit builds a `mailto:` link. The visitor sends the message from their own inbox.
+The address is the `email` value in `src/app/content/site.ts`. Submit builds a `mailto:` link. The visitor sends the message from their own inbox.
