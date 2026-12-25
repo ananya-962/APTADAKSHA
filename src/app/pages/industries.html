@@ -1,0 +1,13 @@
+<app-page-hero
+  kicker="Industries"
+  title="Sectors where multi-office files are normal."
+  lede="The practice is defined by the kind of coordination, not by a single industry licence."
+/>
+<section class="mx-auto grid max-w-6xl gap-4 px-5 py-16 sm:grid-cols-2">
+  @for (item of industries; track item.title) {
+    <article class="border border-line p-5">
+      <h2 class="font-serif text-2xl">{{ item.title }}</h2>
+      <p class="mt-3 text-sm leading-6 text-mist">{{ item.text }}</p>
+    </article>
+  }
+</section>

@@ -1,23 +1,21 @@
 import { Routes } from '@angular/router';
+import { AboutPage } from './pages/about';
+import { ContactPage } from './pages/contact';
+import { FaqPage } from './pages/faq';
+import { FounderPage } from './pages/founder';
 import { HomePage } from './pages/home';
-import {
-  AboutPage,
-  ContactPage,
-  FaqPage,
-  FounderPage,
-  IndustriesPage,
-  MediaPage,
-  PrivacyPage,
-  ProcessPage,
-  ReportsPage,
-  ServicesPage,
-  SingleWindowPage,
-  TermsPage,
-  UpdatesPage,
-} from './pages/info';
+import { IndustriesPage } from './pages/industries';
+import { MediaPage } from './pages/media';
 import { NotFoundPage } from './pages/not-found';
+import { PrivacyPage } from './pages/privacy';
+import { ProcessPage } from './pages/process';
+import { ReportsPage } from './pages/reports';
 import { ServicePage } from './pages/service-page';
+import { ServicesPage } from './pages/services';
+import { SingleWindowPage } from './pages/single-window';
+import { TermsPage } from './pages/terms';
 import { UpdateArticlePage } from './pages/update-article';
+import { UpdatesPage } from './pages/updates';
 
 export const routes: Routes = [
   { path: '', component: HomePage },

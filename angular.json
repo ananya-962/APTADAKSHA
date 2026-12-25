@@ -7,6 +7,11 @@
   "projects": {
     "aptadaksha": {
       "projectType": "application",
+      "schematics": {
+        "@schematics/angular:component": {
+          "style": "scss"
+        }
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -15,6 +20,7 @@
           "builder": "@angular/build:application",
           "options": {
             "browser": "src/main.ts",
+            "inlineStyleLanguage": "scss",
             "tsConfig": "tsconfig.app.json",
             "outputPath": {
               "base": "dist",

@@ -1,0 +1,15 @@
+<app-page-hero
+  kicker="Contact"
+  title="Discuss a requirement"
+  lede="The form prepares an email on your own computer. It does not send anything until you press send in your email app."
+/>
+<section class="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-[1fr_280px]">
+  <app-contact-form />
+  <aside class="h-fit border border-line bg-panel p-5 text-sm leading-6">
+    <p class="text-xs uppercase tracking-[0.16em] text-gold">Direct</p>
+    <p class="mt-3"><a class="text-cream hover:text-gold" [href]="'mailto:' + site.email">{{ site.email }}</a></p>
+    <p class="mt-2 text-mist">{{ site.phone }}</p>
+    <p class="mt-2 text-mist">{{ site.locations }}</p>
+    <p class="mt-4 text-mist">{{ site.response }}</p>
+  </aside>
+</section>

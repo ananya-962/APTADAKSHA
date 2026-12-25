@@ -1,0 +1,17 @@
+<app-page-hero
+  kicker="Process"
+  title="Five steps, with a refusal available at step two."
+  lede="The sequence is the same for a permission file and for an organisational desk. The documents change."
+/>
+<ol class="mx-auto max-w-3xl space-y-4 px-5 py-16">
+  @for (step of steps; track step.n) {
+    <li class="grid grid-cols-[auto_1fr] gap-4 border border-line p-5">
+      <span class="font-serif text-2xl text-gold">{{ step.n }}</span>
+      <div>
+        <h2 class="font-serif text-2xl">{{ step.title }}</h2>
+        <p class="mt-2 text-sm leading-6 text-mist">{{ step.text }}</p>
+      </div>
+    </li>
+  }
+</ol>
+<app-cta-band />

@@ -6,6 +6,7 @@ import { nav, site } from './content/site';
   selector: 'app-root',
   imports: [RouterLink, RouterLinkActive, RouterOutlet],
   templateUrl: './app.html',
+  styleUrl: './app.scss',
 })
 export class App {
   readonly site = site;
