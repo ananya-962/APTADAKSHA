@@ -5,10 +5,5 @@
     @if (lede()) {
       <p class="mt-5 max-w-2xl text-base leading-7 text-mist">{{ lede() }}</p>
     }
-    @if (action(); as link) {
-      <a [routerLink]="link.href" class="mt-8 inline-block bg-navy px-5 py-3 text-sm font-semibold text-ivory">
-        {{ link.label }}
-      </a>
-    }
   </div>
 </section>

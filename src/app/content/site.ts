@@ -9,17 +9,6 @@ export const site = {
     "Timelines and outcomes depend on the authority, the file, and the facts of the matter. APTADAKSHA coordinates and advises. It does not guarantee an approval, a hearing date, or a commercial result.",
 }
 
-export const ticker = [
-  "Government liaisoning",
-  "Institutional coordination",
-  "Organisational support",
-  "Regulatory follow-up",
-  "Appointment coordination",
-  "Judicial process support",
-  "Stakeholder governance",
-  "Execution tracking",
-]
-
 export const nav: { label: string; href: string; children?: { label: string; href: string }[] }[] = [
   {
     label: "Services",
