@@ -6,10 +6,10 @@
 <ol class="mx-auto max-w-3xl space-y-4 px-5 py-16">
   @for (step of steps; track step.n) {
     <li class="grid grid-cols-[auto_1fr] gap-4 border border-line p-5">
-      <span class="font-serif text-2xl text-gold-deep">{{ step.n }}</span>
+      <span class="font-serif text-lg lg:text-2xl xl:text-3xl text-gold-deep">{{ step.n }}</span>
       <div>
-        <h2 class="font-serif text-2xl">{{ step.title }}</h2>
-        <p class="mt-2 text-sm leading-6 text-mist">{{ step.text }}</p>
+        <h2 class="font-serif text-lg lg:text-2xl xl:text-3xl">{{ step.title }}</h2>
+        <p class="mt-2 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ step.text }}</p>
       </div>
     </li>
   }

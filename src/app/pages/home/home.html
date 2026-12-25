@@ -1,11 +1,11 @@
 <section class="border-b border-line">
-  <div class="mx-auto grid max-w-6xl gap-12 px-5 py-16 md:grid-cols-[1.3fr_0.7fr] md:py-24">
+  <div class="mx-auto grid max-w-6xl gap-12 px-5 pt-8 pb-12 md:grid-cols-[1.3fr_0.7fr] lg:pt-10 lg:pb-16">
     <div>
       <p class="text-xs uppercase tracking-[0.22em] text-gold-deep">India · Institutional coordination</p>
-      <h1 class="mt-5 font-serif text-4xl leading-[1.15] md:text-6xl">
+      <h1 class="mt-3 font-serif text-lg leading-[1.15] sm:text-xl lg:text-3xl xl:text-4xl 2xl:text-5xl">
         Government liaisoning with a written record of the work.
       </h1>
-      <p class="mt-6 max-w-xl text-base leading-7 text-mist">
+      <p class="mt-6 max-w-xl text-sm leading-6 text-mist lg:text-base lg:leading-7 xl:text-lg">
         {{ site.name }} helps businesses and institutions move files, meetings, and internal coordination across public offices. Organisational support sits beside the liaison work, so the client’s own team can keep up.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
@@ -29,13 +29,13 @@
 <section class="mx-auto max-w-6xl px-5 py-16">
   <div class="max-w-2xl">
     <p class="text-xs uppercase tracking-[0.18em] text-gold-deep">Capabilities</p>
-    <h2 class="mt-3 font-serif text-3xl md:text-4xl">Six ways a mandate is staffed</h2>
+    <h2 class="mt-3 font-serif text-xl lg:text-3xl xl:text-4xl">Six ways a mandate is staffed</h2>
   </div>
   <div class="mt-8 grid gap-4 md:grid-cols-3">
     @for (item of capabilities; track item.title) {
       <article class="border border-line border-l-[3px] border-l-gold bg-panel p-5">
-        <h3 class="font-serif text-xl">{{ item.title }}</h3>
-        <p class="mt-3 text-sm leading-6 text-mist">{{ item.text }}</p>
+        <h3 class="font-serif text-lg lg:text-xl xl:text-2xl">{{ item.title }}</h3>
+        <p class="mt-3 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ item.text }}</p>
       </article>
     }
   </div>
@@ -45,9 +45,9 @@
   <div class="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-2">
     <div>
       <p class="text-xs uppercase tracking-[0.18em] text-gold-deep">The practice</p>
-      <h2 class="mt-3 font-serif text-3xl">A counterpart for the file, not a slogan for the sector.</h2>
+      <h2 class="mt-3 font-serif text-xl lg:text-3xl xl:text-4xl">A counterpart for the file, not a slogan for the sector.</h2>
     </div>
-    <div class="space-y-4 text-sm leading-7 text-mist">
+    <div class="space-y-4 text-sm leading-6 text-mist lg:text-base lg:leading-7">
       <p>
         Government-related work stalls when nobody owns the follow-up. Departments ask for papers. Counsel asks for facts. The project team hears a different version of both.
       </p>
@@ -61,14 +61,14 @@
 
 <section class="mx-auto max-w-6xl px-5 py-16">
   <div class="flex items-end justify-between gap-4">
-    <h2 class="font-serif text-3xl">Services</h2>
+    <h2 class="font-serif text-xl lg:text-3xl xl:text-4xl">Services</h2>
     <a routerLink="/services" class="text-sm text-gold-deep">All services</a>
   </div>
   <div class="mt-8 grid gap-4 md:grid-cols-2">
     @for (service of services; track service.slug) {
       <a [routerLink]="'/' + service.slug" class="border border-line border-l-[3px] border-l-gold bg-panel p-5 hover:border-gold">
-        <h3 class="font-serif text-2xl">{{ service.title }}</h3>
-        <p class="mt-3 text-sm leading-6 text-mist">{{ service.home }}</p>
+        <h3 class="font-serif text-lg lg:text-2xl xl:text-3xl">{{ service.title }}</h3>
+        <p class="mt-3 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ service.home }}</p>
       </a>
     }
   </div>
@@ -76,13 +76,13 @@
 
 <section class="border-t border-line">
   <div class="mx-auto max-w-6xl px-5 py-16">
-    <h2 class="font-serif text-3xl">How an engagement runs</h2>
-    <ol class="mt-8 grid gap-4 md:grid-cols-5">
+    <h2 class="font-serif text-xl lg:text-3xl xl:text-4xl">How an engagement runs</h2>
+    <ol class="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-5">
       @for (step of steps; track step.n) {
             <li class="border border-line border-l-[3px] border-l-gold bg-panel p-4">
           <p class="text-xs text-gold-deep">{{ step.n }}</p>
-          <h3 class="mt-2 font-serif text-xl">{{ step.title }}</h3>
-          <p class="mt-2 text-sm leading-6 text-mist">{{ step.text }}</p>
+          <h3 class="mt-2 font-serif text-lg lg:text-xl xl:text-2xl">{{ step.title }}</h3>
+          <p class="mt-2 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ step.text }}</p>
         </li>
       }
     </ol>
@@ -92,7 +92,7 @@
 
 <section class="border-t border-line bg-panel">
   <div class="mx-auto max-w-6xl px-5 py-16">
-    <h2 class="font-serif text-3xl">Industries</h2>
+    <h2 class="font-serif text-xl lg:text-3xl xl:text-4xl">Industries</h2>
     <div class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
       @for (item of industries; track item.title) {
             <article class="border border-line border-l-[3px] border-l-gold bg-panel p-4">
@@ -105,12 +105,12 @@
 </section>
 
 <section class="mx-auto max-w-6xl px-5 py-16">
-  <h2 class="font-serif text-3xl">Where the work shows up</h2>
+  <h2 class="font-serif text-xl lg:text-3xl xl:text-4xl">Where the work shows up</h2>
   <div class="mt-8 grid gap-4 md:grid-cols-3">
     @for (item of execution; track item.title) {
       <article class="border-t border-gold pt-4">
-        <h3 class="font-serif text-xl">{{ item.title }}</h3>
-        <p class="mt-2 text-sm leading-6 text-mist">{{ item.text }}</p>
+        <h3 class="font-serif text-lg lg:text-xl xl:text-2xl">{{ item.title }}</h3>
+        <p class="mt-2 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ item.text }}</p>
       </article>
     }
   </div>
@@ -120,15 +120,15 @@
 <section class="border-t border-line">
   <div class="mx-auto max-w-6xl px-5 py-16">
     <div class="flex items-end justify-between">
-      <h2 class="font-serif text-3xl">Insights</h2>
+      <h2 class="font-serif text-xl lg:text-3xl xl:text-4xl">Insights</h2>
       <a routerLink="/updates" class="text-sm text-gold-deep">All notes</a>
     </div>
     <div class="mt-8 grid gap-4 md:grid-cols-2">
       @for (post of posts; track post.slug) {
         <a [routerLink]="'/updates/' + post.slug" class="border border-line border-l-[3px] border-l-gold bg-panel p-5 hover:border-gold">
           <p class="text-xs uppercase tracking-[0.14em] text-gold-deep">{{ post.category }} · {{ post.date }}</p>
-          <h3 class="mt-3 font-serif text-2xl">{{ post.title }}</h3>
-          <p class="mt-3 text-sm leading-6 text-mist">{{ post.excerpt }}</p>
+          <h3 class="mt-3 font-serif text-lg lg:text-2xl xl:text-3xl">{{ post.title }}</h3>
+          <p class="mt-3 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ post.excerpt }}</p>
         </a>
       }
     </div>
@@ -137,8 +137,8 @@
 
 <section class="border-t border-line bg-panel">
   <div class="mx-auto max-w-6xl px-5 py-16">
-    <h2 class="font-serif text-4xl">Tell us what the file is waiting on.</h2>
-    <p class="mt-4 max-w-xl text-sm leading-6 text-mist">Email {{ site.email }}. Response target: {{ site.response }}.</p>
+    <h2 class="font-serif text-lg sm:text-xl lg:text-3xl xl:text-4xl 2xl:text-5xl">Tell us what the file is waiting on.</h2>
+    <p class="mt-4 max-w-xl text-sm leading-6 text-mist lg:text-base xl:text-lg">Email {{ site.email }}. Response target: {{ site.response }}.</p>
     <a routerLink="/contact" class="mt-6 inline-block bg-navy px-5 py-3 text-sm font-semibold text-ivory">Prepare an inquiry</a>
   </div>
 </section>

@@ -6,13 +6,13 @@
 <section class="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
   @for (service of services; track service.slug) {
     <a [routerLink]="'/' + service.slug" class="border border-line border-l-[3px] border-l-gold bg-panel p-6 hover:border-gold-deep">
-      <h2 class="font-serif text-2xl">{{ service.title }}</h2>
-      <p class="mt-3 text-sm leading-6 text-mist">{{ service.summary }}</p>
+      <h2 class="font-serif text-lg lg:text-2xl xl:text-3xl">{{ service.title }}</h2>
+      <p class="mt-3 text-sm leading-6 text-mist lg:text-base lg:leading-7">{{ service.summary }}</p>
     </a>
   }
   <a routerLink="/services/single-window-clearance" class="border border-line border-l-[3px] border-l-gold bg-panel p-6 hover:border-gold md:col-span-2">
-    <h2 class="font-serif text-2xl">Single window clearance</h2>
-    <p class="mt-3 text-sm leading-6 text-mist">
+    <h2 class="font-serif text-lg lg:text-2xl xl:text-3xl">Single window clearance</h2>
+    <p class="mt-3 text-sm leading-6 text-mist lg:text-base lg:leading-7">
       How to read a state single-window process without treating the portal clock as a promise.
     </p>
   </a>

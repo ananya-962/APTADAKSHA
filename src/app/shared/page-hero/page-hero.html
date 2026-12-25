@@ -1,9 +1,9 @@
 <section class="border-b border-line">
-  <div class="mx-auto max-w-6xl px-5 py-16 md:py-20">
-    <p class="text-xs uppercase tracking-[0.2em] text-gold-deep">{{ kicker() }}</p>
-    <h1 class="mt-4 max-w-3xl font-serif text-4xl leading-tight text-cream md:text-5xl">{{ title() }}</h1>
+  <div class="mx-auto max-w-6xl px-5 pt-8 pb-10 lg:pt-10 lg:pb-14">
+    <p class="text-[10px] uppercase tracking-[0.16em] text-gold-deep lg:text-xs lg:tracking-[0.2em]">{{ kicker() }}</p>
+    <h1 class="mt-3 max-w-3xl font-serif text-lg leading-tight text-cream sm:text-xl lg:text-3xl xl:text-4xl 2xl:text-5xl">{{ title() }}</h1>
     @if (lede()) {
-      <p class="mt-5 max-w-2xl text-base leading-7 text-mist">{{ lede() }}</p>
+      <p class="mt-5 max-w-2xl text-sm leading-6 text-mist lg:text-base lg:leading-7 xl:text-lg">{{ lede() }}</p>
     }
   </div>
 </section>
