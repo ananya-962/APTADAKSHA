@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
-import { site } from '../content/site';
-import { ContactForm } from '../shared/contact-form';
-import { PageHero } from '../shared/page-hero';
+import { site } from '../../content/site';
+import { ContactForm } from '../../shared/contact-form';
+import { PageHero } from '../../shared/page-hero';
 
 @Component({
   selector: 'app-contact',

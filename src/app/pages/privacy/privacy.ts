@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { site } from '../content/site';
-import { PageHero } from '../shared/page-hero';
+import { site } from '../../content/site';
+import { PageHero } from '../../shared/page-hero';
 
 @Component({
   selector: 'app-privacy',

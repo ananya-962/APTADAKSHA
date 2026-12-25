@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { PageHero } from '../shared/page-hero';
+import { PageHero } from '../../shared/page-hero';
 
 @Component({
   selector: 'app-reports',

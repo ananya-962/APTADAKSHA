@@ -2,10 +2,10 @@ import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute } from '@angular/router';
 import { map } from 'rxjs';
-import { services } from '../content/site';
-import { CtaBand } from '../shared/cta-band';
-import { PageHero } from '../shared/page-hero';
-import { NotFoundPage } from './not-found';
+import { services } from '../../content/site';
+import { CtaBand } from '../../shared/cta-band';
+import { PageHero } from '../../shared/page-hero';
+import { NotFoundPage } from '../not-found/not-found';
 
 @Component({
   selector: 'app-service-page',

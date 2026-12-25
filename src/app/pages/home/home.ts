@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { posts } from '../content/posts';
-import { capabilities, execution, industries, services, site, steps } from '../content/site';
+import { posts } from '../../content/posts';
+import { capabilities, execution, industries, services, site, steps } from '../../content/site';
 
 @Component({
   selector: 'app-home',

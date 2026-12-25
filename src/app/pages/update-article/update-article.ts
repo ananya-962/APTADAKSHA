@@ -2,8 +2,8 @@ import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { map } from 'rxjs';
-import { posts } from '../content/posts';
-import { NotFoundPage } from './not-found';
+import { posts } from '../../content/posts';
+import { NotFoundPage } from '../not-found/not-found';
 
 @Component({
   selector: 'app-update-article',

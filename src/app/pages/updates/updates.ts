@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { posts } from '../content/posts';
-import { PageHero } from '../shared/page-hero';
+import { posts } from '../../content/posts';
+import { PageHero } from '../../shared/page-hero';
 
 @Component({
   selector: 'app-updates',
