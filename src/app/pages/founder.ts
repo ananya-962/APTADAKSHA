@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { site } from '../content/site';
 import { PageHero } from '../shared/page-hero';
 
 @Component({
@@ -7,4 +8,6 @@ import { PageHero } from '../shared/page-hero';
   templateUrl: './founder.html',
   styleUrl: './founder.scss',
 })
-export class FounderPage {}
+export class FounderPage {
+  readonly site = site;
+}

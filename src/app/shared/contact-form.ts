@@ -19,23 +19,33 @@ export class ContactForm {
     organisation: '',
     email: '',
     phone: '',
-    region: 'India',
+    region: '',
     inquiry: '',
+    inquiryOther: '',
     sector: '',
+    sectorOther: '',
     scale: '',
     details: '',
   };
 
   submit() {
-    const subject = `APTADAKSHA inquiry — ${this.fields.inquiry || 'General'} — ${this.fields.name}`;
+    const inquiry =
+      this.fields.inquiry === 'Other' && this.fields.inquiryOther
+        ? `Other enquiry — ${this.fields.inquiryOther}`
+        : this.fields.inquiry;
+    const sector =
+      this.fields.sector === 'Other' && this.fields.sectorOther
+        ? `Other sector — ${this.fields.sectorOther}`
+        : this.fields.sector;
+    const subject = `APTADAKSHA inquiry — ${inquiry || 'General'} — ${this.fields.name}`;
     const body = [
       `Name: ${this.fields.name}`,
       `Organisation: ${this.fields.organisation || '—'}`,
       `Email: ${this.fields.email}`,
       `Phone: ${this.fields.phone}`,
-      `Region: ${this.fields.region}`,
-      `Inquiry: ${this.fields.inquiry}`,
-      `Sector: ${this.fields.sector}`,
+      `City and state: ${this.fields.region}`,
+      `Inquiry: ${inquiry}`,
+      `Sector: ${sector}`,
       `Project scale: ${this.fields.scale || '—'}`,
       '',
       this.fields.details,

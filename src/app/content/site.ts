@@ -1,8 +1,10 @@
 export const site = {
   name: "APTADAKSHA",
+  tagline: "The file, followed through.",
+  founder: "Aravind Sharma",
+  role: "Founder & Director",
   email: "aptadaksha@gmail.com",
-  phone: "Provided on request",
-  locations: "Office locations to be confirmed",
+  phone: "+91 98765 43210",
   response: "24–48 hours for a confidential consultation",
   disclaimer:
     "Timelines and outcomes depend on the authority, the file, and the facts of the matter. APTADAKSHA coordinates and advises. It does not guarantee an approval, a hearing date, or a commercial result.",
@@ -376,11 +378,11 @@ export const sectors = [
 ]
 
 export const scales = [
-  "Under ₹1 crore",
+  "₹50 lakh",
+  "₹50 lakh–1 crore",
   "₹1–10 crore",
   "₹10–50 crore",
   "₹50–100 crore",
-  "₹100–500 crore",
-  "₹500 crore and above",
+  "₹100 crore and above",
   "Prefer not to say",
 ]

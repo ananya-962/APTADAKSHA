@@ -1,7 +1,7 @@
 <form ngNativeValidate (ngSubmit)="submit()" class="space-y-5">
   <div class="grid gap-5 md:grid-cols-2">
     <label class="block text-sm">
-      Full name
+      Full name <span class="text-gold-deep" aria-hidden="true">*</span>
       <input
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         name="name"
@@ -20,7 +20,7 @@
       />
     </label>
     <label class="block text-sm">
-      Email
+      Email <span class="text-gold-deep" aria-hidden="true">*</span>
       <input
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         type="email"
@@ -31,7 +31,7 @@
       />
     </label>
     <label class="block text-sm">
-      Phone
+      Phone <span class="text-gold-deep" aria-hidden="true">*</span>
       <input
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         type="tel"
@@ -42,16 +42,17 @@
       />
     </label>
     <label class="block text-sm">
-      Service region
+      City and state <span class="text-gold-deep" aria-hidden="true">*</span>
       <input
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         name="region"
         [(ngModel)]="fields.region"
+        placeholder="Hyderabad, Telangana"
         required
       />
     </label>
     <label class="block text-sm">
-      Inquiry type
+      Inquiry type <span class="text-gold-deep" aria-hidden="true">*</span>
       <select
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         name="inquiry"
@@ -64,8 +65,18 @@
         }
       </select>
     </label>
+    @if (fields.inquiry === 'Other') {
+      <label class="block text-sm md:col-span-2">
+        Other enquiry
+        <input
+          class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
+          name="inquiryOther"
+          [(ngModel)]="fields.inquiryOther"
+        />
+      </label>
+    }
     <label class="block text-sm">
-      Sector
+      Sector <span class="text-gold-deep" aria-hidden="true">*</span>
       <select
         class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
         name="sector"
@@ -78,6 +89,16 @@
         }
       </select>
     </label>
+    @if (fields.sector === 'Other') {
+      <label class="block text-sm md:col-span-2">
+        Other sector
+        <input
+          class="mt-2 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
+          name="sectorOther"
+          [(ngModel)]="fields.sectorOther"
+        />
+      </label>
+    }
     <label class="block text-sm">
       Estimated project scale
       <select
@@ -93,7 +114,7 @@
     </label>
   </div>
   <label class="block text-sm">
-    Project details
+    Project details <span class="text-gold-deep" aria-hidden="true">*</span>
     <textarea
       class="mt-2 min-h-36 w-full border border-line bg-panel px-3 py-2 text-sm text-cream outline-none focus:border-gold"
       name="details"
@@ -101,6 +122,7 @@
       required
     ></textarea>
   </label>
+  <p class="text-xs leading-5 text-mist"><span class="text-gold-deep">*</span> Required</p>
   <p class="text-xs leading-5 text-mist">
     Submit opens a message in your email app addressed to {{ site.email }}. Nothing is stored on this website.
   </p>

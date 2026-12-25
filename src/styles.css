@@ -32,6 +32,63 @@ body {
   color: #f7f5f0;
 }
 
+a,
+button,
+summary {
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    border-color 160ms ease;
+}
+
+a:hover,
+summary:hover {
+  color: var(--color-gold-deep);
+}
+
+a.border:hover,
+summary:hover,
+ol a:hover {
+  border-color: var(--color-gold);
+  background-color: #f3e6c4;
+}
+
+a.border:hover,
+a.border:hover span,
+summary:hover,
+ol a:hover,
+ol a:hover span {
+  color: var(--color-navy);
+}
+
+button:hover,
+a.bg-navy:hover,
+header a.border:hover {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+}
+
+header nav > a:not(.border):hover,
+header nav .group > a:hover {
+  color: var(--color-gold);
+  background-color: transparent;
+}
+
+header nav .group div a:hover {
+  background-color: #f3e6c4;
+  color: var(--color-navy);
+}
+
+a[aria-label="APTADAKSHA home"]:hover,
+a[aria-label="APTADAKSHA home"]:hover span {
+  color: var(--color-ivory);
+  background-color: transparent;
+}
+
+a[aria-label="APTADAKSHA home"]:hover img {
+  filter: brightness(1.35);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
