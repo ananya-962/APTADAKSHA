@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
-import { CtaBand } from '../../shared/cta-band';
-import { PageHero } from '../../shared/page-hero';
+import { CtaBand } from '../../shared/cta-band/cta-band';
+import { PageHero } from '../../shared/page-hero/page-hero';
 
 @Component({
   selector: 'app-single-window',

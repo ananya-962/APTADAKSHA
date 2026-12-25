@@ -8,6 +8,8 @@
         [(ngModel)]="fields.name"
         required
         autocomplete="name"
+        (invalid)="requireField($event, 'Full name')"
+        (input)="clearField($event)"
       />
     </label>
     <label class="block text-sm">
@@ -28,6 +30,8 @@
         [(ngModel)]="fields.email"
         required
         autocomplete="email"
+        (invalid)="requireField($event, 'Email')"
+        (input)="clearField($event)"
       />
     </label>
     <label class="block text-sm">
@@ -39,6 +43,8 @@
         [(ngModel)]="fields.phone"
         required
         autocomplete="tel"
+        (invalid)="requireField($event, 'Phone')"
+        (input)="clearField($event)"
       />
     </label>
     <label class="block text-sm">
@@ -49,6 +55,8 @@
         [(ngModel)]="fields.region"
         placeholder="Hyderabad, Telangana"
         required
+        (invalid)="requireField($event, 'City and state')"
+        (input)="clearField($event)"
       />
     </label>
     <label class="block text-sm">
@@ -58,6 +66,9 @@
         name="inquiry"
         [(ngModel)]="fields.inquiry"
         required
+        (invalid)="requireField($event, 'Inquiry type')"
+        (input)="clearField($event)"
+        (change)="clearField($event)"
       >
         <option value="">Select</option>
         @for (item of inquiryTypes; track item) {
@@ -82,6 +93,9 @@
         name="sector"
         [(ngModel)]="fields.sector"
         required
+        (invalid)="requireField($event, 'Sector')"
+        (input)="clearField($event)"
+        (change)="clearField($event)"
       >
         <option value="">Select</option>
         @for (item of sectors; track item) {
@@ -120,6 +134,8 @@
       name="details"
       [(ngModel)]="fields.details"
       required
+      (invalid)="requireField($event, 'Project details')"
+      (input)="clearField($event)"
     ></textarea>
   </label>
   <p class="text-xs leading-5 text-mist"><span class="text-gold-deep">*</span> Required</p>

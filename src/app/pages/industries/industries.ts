@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { industries } from '../../content/site';
-import { PageHero } from '../../shared/page-hero';
+import { PageHero } from '../../shared/page-hero/page-hero';
 
 @Component({
   selector: 'app-industries',

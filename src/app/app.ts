@@ -13,6 +13,7 @@ export class App {
   readonly nav = nav;
   readonly year = new Date().getFullYear();
   menuOpen = false;
+  logoReady = true;
 
   closeMenu() {
     this.menuOpen = false;

@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { inquiryTypes, scales, sectors, site } from '../content/site';
+import { inquiryTypes, scales, sectors, site } from '../../content/site';
 
 @Component({
   selector: 'app-contact-form',
@@ -27,6 +27,25 @@ export class ContactForm {
     scale: '',
     details: '',
   };
+
+  requireField(event: Event, label: string) {
+    const field = event.target as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
+    if (field.validity.valueMissing) {
+      field.setCustomValidity(`Please fill out ${label}.`);
+      return;
+    }
+    if (field.validity.typeMismatch) {
+      const name = label === 'Email' ? 'email address' : label;
+      field.setCustomValidity(`Please enter a valid ${name}.`);
+      return;
+    }
+    field.setCustomValidity('');
+  }
+
+  clearField(event: Event) {
+    const field = event.target as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
+    field.setCustomValidity('');
+  }
 
   submit() {
     const inquiry =

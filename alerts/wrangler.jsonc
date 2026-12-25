@@ -1,0 +1,17 @@
+{
+  "name": "aptadaksha-alerts",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-25",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "aptadaksha.com/api/report", "zone_name": "aptadaksha.com" },
+    { "pattern": "www.aptadaksha.com/api/report", "zone_name": "aptadaksha.com" }
+  ],
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "allowed_destination_addresses": ["aptadaksha@gmail.com", "ananya9peruru@gmail.com"],
+      "allowed_sender_addresses": ["alerts@aptadaksha.com"]
+    }
+  ]
+}

@@ -4,7 +4,6 @@ export const site = {
   founder: "Aravind Sharma",
   role: "Founder & Director",
   email: "aptadaksha@gmail.com",
-  phone: "+91 98765 43210",
   response: "24–48 hours for a confidential consultation",
   disclaimer:
     "Timelines and outcomes depend on the authority, the file, and the facts of the matter. APTADAKSHA coordinates and advises. It does not guarantee an approval, a hearing date, or a commercial result.",

@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { services } from '../../content/site';
-import { PageHero } from '../../shared/page-hero';
+import { PageHero } from '../../shared/page-hero/page-hero';
 
 @Component({
   selector: 'app-services',
