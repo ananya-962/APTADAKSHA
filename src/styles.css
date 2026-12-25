@@ -1,15 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Fraunces", "Times New Roman", serif;
-  --font-sans: "Manrope", "Segoe UI", sans-serif;
-  --color-ink: #071112;
-  --color-panel: #102022;
-  --color-panel-2: #173033;
-  --color-line: #2d4541;
-  --color-gold: #e0c48a;
-  --color-cream: #f4f0e7;
-  --color-mist: #c5d2ce;
+  --font-serif: "Libre Baskerville", Georgia, serif;
+  --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
+  --color-ink: #f3efe4;
+  --color-navy: #0e2444;
+  --color-ivory: #f7f5f0;
+  --color-panel: #faf8f2;
+  --color-panel-2: #e9e2d4;
+  --color-line: #d9d0c0;
+  --color-gold: #c4a35a;
+  --color-gold-deep: #8c6e2f;
+  --color-cream: #0e2444;
+  --color-mist: #3e5168;
 }
 
 html {
@@ -19,14 +22,14 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--color-ink);
-  color: var(--color-cream);
+  background: #f3efe4;
+  color: var(--color-navy);
   font-family: var(--font-sans);
 }
 
 ::selection {
-  background: #e0c48a;
-  color: #071112;
+  background: #0e2444;
+  color: #f7f5f0;
 }
 
 @media (prefers-reduced-motion: reduce) {

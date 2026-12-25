@@ -1,6 +1,6 @@
 export const site = {
   name: "APTADAKSHA",
-  email: "hello@example.com",
+  email: "aptadaksha@gmail.com",
   phone: "Provided on request",
   locations: "Office locations to be confirmed",
   response: "24–48 hours for a confidential consultation",

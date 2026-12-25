@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { posts } from '../content/posts';
-import { capabilities, execution, industries, services, site, steps, ticker } from '../content/site';
+import { capabilities, execution, industries, services, site, steps } from '../content/site';
 
 @Component({
   selector: 'app-home',
@@ -17,5 +17,4 @@ export class HomePage {
   readonly industries = industries;
   readonly execution = execution;
   readonly posts = posts.slice(0, 4);
-  readonly loop = [...ticker, ...ticker];
 }

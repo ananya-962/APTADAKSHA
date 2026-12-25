@@ -5,8 +5,8 @@
 />
 <section class="mx-auto grid max-w-6xl gap-4 px-5 py-16 md:grid-cols-2">
   @for (post of posts; track post.slug) {
-    <a [routerLink]="'/updates/' + post.slug" class="border border-line p-5 hover:border-gold">
-      <p class="text-xs uppercase tracking-[0.14em] text-gold">{{ post.category }} · {{ post.date }}</p>
+    <a [routerLink]="'/updates/' + post.slug" class="border border-line border-l-[3px] border-l-gold bg-panel p-5 hover:border-gold-deep">
+      <p class="text-xs uppercase tracking-[0.14em] text-gold-deep">{{ post.category }} · {{ post.date }}</p>
       <h2 class="mt-3 font-serif text-2xl">{{ post.title }}</h2>
       <p class="mt-3 text-sm leading-6 text-mist">{{ post.excerpt }}</p>
     </a>
